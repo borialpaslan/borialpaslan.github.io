@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BA Studio Switzerland — Bombastic Royal</title>
+  <meta name="description" content="Official developer website of BA Studio Switzerland (Boran Alpaslan) for Bombastic Royal — 3D 4-player bomb arena multiplayer built in Unreal Engine 5.8." />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img src="./assets/icon.png" alt="Bombastic Royal Icon" width="38" height="38" />
+        <span>
+          BA Studio Switzerland
+          <span class="brand-sub" data-i18n="brandSub">Independent Game Studio &middot; Boran Alpaslan</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#features" data-i18n="navFeatures">Features</a>
+          <a href="#screenshots" data-i18n="navShots">Screenshots</a>
+          <a href="#support" data-i18n="navSupport">Support</a>
+          <a href="https://borialpaslan.github.io/bombastic-royal-legal/privacy.html" data-i18n="navPrivacy">Privacy</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" id="btn-en" aria-pressed="true">EN</button>
+          <button type="button" id="btn-de" aria-pressed="false">DE</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="eyebrow">Unreal Engine 5.8 &middot; 3D Arena Multiplayer</div>
+          <div class="hero-title-row">
+            <img class="hero-icon" src="./assets/icon.png" alt="Bombastic Royal App Icon" width="68" height="68" />
+            <h1>Bombastic Royal</h1>
+          </div>
+          <p class="lead" data-i18n="heroLead">
+            Fast-paced 4-player 3D bomb arena battles with classic tactical power-ups, online quick matches, 6-digit private friend rooms, and full controller support.
+          </p>
+
+          <div class="badges">
+            <span class="badge">Android 15+ (Vulkan)</span>
+            <span class="badge">iOS</span>
+            <span class="badge" data-i18n="badgeCtrl">Controller / Gamepad</span>
+            <span class="badge status" data-i18n="badgeBeta">Closed Beta &middot; Public Release 2027</span>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#screenshots" data-i18n="ctaShots">View Gameplay</a>
+            <a class="btn" href="#support" data-i18n="ctaSupport">Support &amp; Legal</a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <img src="./assets/hero.jpg" alt="Bombastic Royal Key Art" width="1024" height="500" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="section-head">
+        <h2 data-i18n="featTitle">Built for Fair Competitive Play</h2>
+        <p data-i18n="featSub">Classic grid tactics translated into real-time 3D PBR arenas.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card">
+          <h3 data-i18n="f1Title">4-Player Online &amp; Private Rooms</h3>
+          <p data-i18n="f1Desc">Jump into global Quick Match lobbies or create a 6-digit private room code for friends via Epic Online Services (EOS P2P) and compete on global Elo leaderboards.</p>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="f2Title">100% Unlocked Gameplay &mdash; Zero Pay-to-Win</h3>
+          <p data-i18n="f2Desc">All 32 characters, all 5 arenas, and every power-up are unlocked for every player from day one. No locked stats and no pay-to-win mechanics.</p>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="f3Title">Mobile Touch &amp; Controller Support</h3>
+          <p data-i18n="f3Desc">Play seamlessly with responsive touch D-pad &amp; action buttons or connect a Bluetooth gamepad (Xbox, DualSense, or generic controllers).</p>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="f4Title">Classic Arena Rules &amp; Sudden Death</h3>
+          <p data-i18n="f4Desc">Master Kick, Punch, Power Glove, Pierce Bomb, Line Bomb, Rubber Bomb, Skull curses, and spiral Sudden-Death pressure blocks across 5 distinct arenas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="section-head">
+        <h2 data-i18n="shotsTitle">In-Game Screenshots</h2>
+        <p data-i18n="shotsSub">Click any screenshot to inspect full screen.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="shot-card" type="button" data-shot="./assets/shot1.jpg" data-cap-en="Ice Arena — 4-Player Online Matchmaking &amp; Leaderboards" data-cap-de="Eis-Arena — 4-Spieler Online-Matchmaking &amp; Rangliste">
+          <img src="./assets/shot1.jpg" alt="Bombastic Royal Ice Arena Gameplay" width="1280" height="720" loading="lazy" />
+          <div class="shot-caption" data-i18n="shot1Cap">Ice Arena &mdash; 4-Player Online Matchmaking &amp; Leaderboards</div>
+        </button>
+
+        <button class="shot-card" type="button" data-shot="./assets/shot2.jpg" data-cap-en="Volcano Arena — 5 Arenas &amp; 32 Playable Characters" data-cap-de="Vulkan-Arena — 5 Arenen &amp; 32 spielbare Charaktere">
+          <img src="./assets/shot2.jpg" alt="Bombastic Royal Volcano Arena Gameplay" width="1280" height="720" loading="lazy" />
+          <div class="shot-caption" data-i18n="shot2Cap">Volcano Arena &mdash; 5 Arenas &amp; 32 Playable Characters</div>
+        </button>
+
+        <button class="shot-card" type="button" data-shot="./assets/shot3.jpg" data-cap-en="Pyramid Arena — Classic Power-Ups &amp; Sudden Death" data-cap-de="Pyramiden-Arena — Klassische Power-Ups &amp; Sudden Death">
+          <img src="./assets/shot3.jpg" alt="Bombastic Royal Pyramid Arena Gameplay" width="1280" height="720" loading="lazy" />
+          <div class="shot-caption" data-i18n="shot3Cap">Pyramid Arena &mdash; Classic Power-Ups &amp; Sudden Death</div>
+        </button>
+
+        <button class="shot-card" type="button" data-shot="./assets/shot4.jpg" data-cap-en="Night Arena — 6-Digit Private Rooms &amp; Controller Support" data-cap-de="Nacht-Arena — 6-stellige Private Räume &amp; Controller-Support">
+          <img src="./assets/shot4.jpg" alt="Bombastic Royal Night Arena Gameplay" width="1280" height="720" loading="lazy" />
+          <div class="shot-caption" data-i18n="shot4Cap">Night Arena &mdash; 6-Digit Private Rooms &amp; Controller Support</div>
+        </button>
+      </div>
+    </section>
+
+    <section id="support">
+      <div class="section-head">
+        <h2 data-i18n="supTitle">Support, Contact &amp; Legal</h2>
+        <p data-i18n="supSub">Official developer contact for Google Play, Apple App Store, bug reports, and privacy requests.</p>
+      </div>
+
+      <div class="support-grid">
+        <div class="card">
+          <h3 data-i18n="devCardTitle">Developer &amp; Support Contact</h3>
+          <ul class="info-list">
+            <li><strong data-i18n="lblStudio">Studio / Publisher:</strong> BA Studio Switzerland (Boran Alpaslan)</li>
+            <li><strong data-i18n="lblEmail">Support Email:</strong> <a href="mailto:bori.alpaslan.apps@gmail.com">bori.alpaslan.apps@gmail.com</a></li>
+            <li><strong data-i18n="lblAddress">Address:</strong> Zuercherstrasse 1, 4332 Stein, Aargau, Switzerland</li>
+            <li><strong data-i18n="lblAppId">Package / Bundle ID:</strong> <code>com.bombasticroyal.arena</code></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="legalCardTitle">Legal Documents &amp; Verification</h3>
+          <div class="legal-links">
+            <a class="legal-link" href="https://borialpaslan.github.io/bombastic-royal-legal/privacy.html">
+              <span data-i18n="lnkPrivacy">Privacy Policy / Datenschutzerkl&auml;rung</span>
+              <span>&rarr;</span>
+            </a>
+            <a class="legal-link" href="https://borialpaslan.github.io/bombastic-royal-legal/privacy.html#deletion">
+              <span data-i18n="lnkDelete">Account &amp; Data Deletion</span>
+              <span>&rarr;</span>
+            </a>
+            <a class="legal-link" href="https://borialpaslan.github.io/bombastic-royal-legal/terms.html">
+              <span data-i18n="lnkTerms">Terms of Use / Nutzungsbedingungen</span>
+              <span>&rarr;</span>
+            </a>
+            <a class="legal-link" href="./app-ads.txt">
+              <span>AdMob Verification (app-ads.txt)</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 BA Studio Switzerland &middot; Boran Alpaslan &middot; Zuercherstrasse 1, 4332 Stein, Switzerland</span>
+      <span data-i18n="footerNote">Free static site &middot; No cookies or web tracking</span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-top">
+      <strong id="lightbox-title">Screenshot</strong>
+      <button type="button" class="lightbox-close" id="lightbox-close" data-i18n="closeBtn">Close</button>
+    </div>
+    <img id="lightbox-img" src="" alt="" width="1280" height="720" />
+  </dialog>
+
+  <script>
+    const copy = {
+      en: {
+        brandSub: "Independent Game Studio \u00b7 Boran Alpaslan",
+        navFeatures: "Features",
+        navShots: "Screenshots",
+        navSupport: "Support",
+        navPrivacy: "Privacy",
+        eyebrow: "Unreal Engine 5.8 \u00b7 3D Arena Multiplayer",
+        heroLead: "Fast-paced 4-player 3D bomb arena battles with classic tactical power-ups, online quick matches, 6-digit private friend rooms, and full controller support.",
+        badgeCtrl: "Controller / Gamepad",
+        badgeBeta: "Closed Beta \u00b7 Public Release 2027",
+        ctaShots: "View Gameplay",
+        ctaSupport: "Support & Legal",
+        featTitle: "Built for Fair Competitive Play",
+        featSub: "Classic grid tactics translated into real-time 3D PBR arenas.",
+        f1Title: "4-Player Online & Private Rooms",
+        f1Desc: "Jump into global Quick Match lobbies or create a 6-digit private room code for friends via Epic Online Services (EOS P2P) and compete on global Elo leaderboards.",
+        f2Title: "100% Unlocked Gameplay \u2014 Zero Pay-to-Win",
+        f2Desc: "All 32 characters, all 5 arenas, and every power-up are unlocked for every player from day one. No locked stats and no pay-to-win mechanics.",
+        f3Title: "Mobile Touch & Controller Support",
+        f3Desc: "Play seamlessly with responsive touch D-pad & action buttons or connect a Bluetooth gamepad (Xbox, DualSense, or generic controllers).",
+        f4Title: "Classic Arena Rules & Sudden Death",
+        f4Desc: "Master Kick, Punch, Power Glove, Pierce Bomb, Line Bomb, Rubber Bomb, Skull curses, and spiral Sudden-Death pressure blocks across 5 distinct arenas.",
+        shotsTitle: "In-Game Screenshots",
+        shotsSub: "Click any screenshot to inspect full screen.",
+        shot1Cap: "Ice Arena \u2014 4-Player Online Matchmaking & Leaderboards",
+        shot2Cap: "Volcano Arena \u2014 5 Arenas & 32 Playable Characters",
+        shot3Cap: "Pyramid Arena \u2014 Classic Power-Ups & Sudden Death",
+        shot4Cap: "Night Arena \u2014 6-Digit Private Rooms & Controller Support",
+        supTitle: "Support, Contact & Legal",
+        supSub: "Official developer contact for Google Play, Apple App Store, bug reports, and privacy requests.",
+        devCardTitle: "Developer & Support Contact",
+        lblStudio: "Studio / Publisher:",
+        lblEmail: "Support Email:",
+        lblAddress: "Address:",
+        lblAppId: "Package / Bundle ID:",
+        legalCardTitle: "Legal Documents & Verification",
+        lnkPrivacy: "Privacy Policy / Datenschutzerkl\u00e4rung",
+        lnkDelete: "Account & Data Deletion",
+        lnkTerms: "Terms of Use / Nutzungsbedingungen",
+        footerNote: "Free static site \u00b7 No cookies or web tracking",
+        closeBtn: "Close"
+      },
+      de: {
+        brandSub: "Unabh\u00e4ngiges Game-Studio \u00b7 Boran Alpaslan",
+        navFeatures: "Features",
+        navShots: "Screenshots",
+        navSupport: "Support",
+        navPrivacy: "Datenschutz",
+        eyebrow: "Unreal Engine 5.8 \u00b7 3D-Arena-Multiplayer",
+        heroLead: "Schnelle 4-Spieler-3D-Bomben-Arena-Duelle mit klassischen Power-Ups, Online-Quick-Matches, 6-stelligen Privaten R\u00e4umen und vollem Controller-Support.",
+        badgeCtrl: "Controller / Gamepad",
+        badgeBeta: "Closed Beta \u00b7 Ver\u00f6ffentlichung 2027",
+        ctaShots: "Gameplay ansehen",
+        ctaSupport: "Support & Rechtliches",
+        featTitle: "Gemacht f\u00fcr faires Gameplay",
+        featSub: "Klassische Raster-Taktik in modernen 3D-PBR-Arenen.",
+        f1Title: "4-Spieler Online & Private R\u00e4ume",
+        f1Desc: "Starte direkt ins globale Schnelle Spiel oder erstelle einen 6-stelligen Privaten Raum f\u00fcr Freunde \u00fcber Epic Online Services (EOS P2P) inklusive globaler Elo-Rangliste.",
+        f2Title: "100 % Freigeschaltet \u2014 Kein Pay-to-Win",
+        f2Desc: "Alle 32 Charaktere, alle 5 Arenen und s\u00e4mtliche Power-Ups sind ab Tag 1 f\u00fcr alle Spieler freigeschaltet. Keine versteckten Werte, kein Pay-to-Win.",
+        f3Title: "Touch- & Controller-Unterst\u00fctzung",
+        f3Desc: "Spiele pr\u00e4zise per Touch-Steuerkreuz & Aktionsbuttons oder verbinde ein Bluetooth-Gamepad (Xbox, DualSense oder Standard-Controller).",
+        f4Title: "Klassische Regeln & Sudden Death",
+        f4Desc: "Meistere Kick, Punch, Power Glove, Pierce-, Line- und Rubber-Bomben, Skull-Fl\u00fcche sowie spiralf\u00f6rmige Sudden-Death-Bl\u00f6cke in 5 Arenen.",
+        shotsTitle: "Screenshots aus dem Spiel",
+        shotsSub: "Klicke auf ein Bild f\u00fcr die Gro\u00dfansicht.",
+        shot1Cap: "Eis-Arena \u2014 4-Spieler Online-Matchmaking & Rangliste",
+        shot2Cap: "Vulkan-Arena \u2014 5 Arenen & 32 spielbare Charaktere",
+        shot3Cap: "Pyramiden-Arena \u2014 Klassische Power-Ups & Sudden Death",
+        shot4Cap: "Nacht-Arena \u2014 6-stellige Private R\u00e4ume & Controller-Support",
+        supTitle: "Support, Kontakt & Rechtliches",
+        supSub: "Offizieller Entwicklerkontakt f\u00fcr Google Play, Apple App Store, Fehlerberichte und Datenschutzanfragen.",
+        devCardTitle: "Entwickler- & Supportkontakt",
+        lblStudio: "Studio / Herausgeber:",
+        lblEmail: "Support-E-Mail:",
+        lblAddress: "Adresse:",
+        lblAppId: "Paket- / Bundle-ID:",
+        legalCardTitle: "Rechtliche Hinweise & Verifikation",
+        lnkPrivacy: "Datenschutzerkl\u00e4rung / Privacy Policy",
+        lnkDelete: "Konto- & Datenl\u00f6schung",
+        lnkTerms: "Nutzungsbedingungen / Terms of Use",
+        footerNote: "Kostenlose statische Seite \u00b7 Keine Cookies oder Web-Tracking",
+        closeBtn: "Schlie\u00dfen"
+      }
+    };
+
+    let currentLang = (navigator.language || "en").toLowerCase().startsWith("de") ? "de" : "en";
+    const btnEn = document.getElementById("btn-en");
+    const btnDe = document.getElementById("btn-de");
+
+    function setLang(lang) {
+      currentLang = lang === "de" ? "de" : "en";
+      document.documentElement.lang = currentLang;
+      btnEn.setAttribute("aria-pressed", String(currentLang === "en"));
+      btnDe.setAttribute("aria-pressed", String(currentLang === "de"));
+      const dict = copy[currentLang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    btnEn.addEventListener("click", () => setLang("en"));
+    btnDe.addEventListener("click", () => setLang("de"));
+    setLang(currentLang);
+
+    const dlg = document.getElementById("lightbox");
+    const dlgImg = document.getElementById("lightbox-img");
+    const dlgTitle = document.getElementById("lightbox-title");
+    document.querySelectorAll("[data-shot]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const cap = btn.getAttribute(currentLang === "de" ? "data-cap-de" : "data-cap-en");
+        dlgImg.src = btn.getAttribute("data-shot");
+        dlgImg.alt = cap;
+        dlgTitle.textContent = cap;
+        dlg.showModal();
+      });
+    });
+    document.getElementById("lightbox-close").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("click", (e) => {
+      if (e.target === dlg) dlg.close();
+    });
+  </script>
+</body>
+</html>
