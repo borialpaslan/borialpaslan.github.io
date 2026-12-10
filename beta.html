@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bombastic Royal — Closed Beta Onboarding (Android 15+ &amp; iOS)</title>
+  <meta name="description" content="Join the Bombastic Royal Android 15+ Closed Beta via Google Group + Google Play Opt-in, or test on iOS via TestFlight." />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .beta-hero {
+      padding: 40px 0 22px;
+    }
+    .beta-hero .lead {
+      max-width: 72ch;
+    }
+    .callout {
+      background: rgba(240, 184, 58, 0.09);
+      border: 1px solid rgba(240, 184, 58, 0.55);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin: 8px 0 28px;
+    }
+    .callout-title {
+      font-weight: 800;
+      color: var(--gold);
+      font-size: 1rem;
+      margin: 0 0 6px;
+    }
+    .callout p {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+    .step-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #111622;
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+    .step-card h2 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      color: var(--text);
+    }
+    .step-note {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .ios-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .ios-card-copy {
+      max-width: 64ch;
+    }
+    @media (max-width: 900px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/icon.png" alt="Bombastic Royal Icon" width="38" height="38" />
+        <span>
+          BA Studio Switzerland
+          <span class="brand-sub" data-i18n="brandSub">Independent Game Studio &middot; Boran Alpaslan</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./index.html" data-i18n="navHome">Home</a>
+          <a href="./beta.html" style="color: var(--gold);" data-i18n="navBeta">Closed Beta</a>
+          <a href="./index.html#support" data-i18n="navSupport">Support</a>
+          <a href="https://borialpaslan.github.io/bombastic-royal-legal/privacy.html" data-i18n="navPrivacy">Privacy</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" id="btn-en" aria-pressed="true">EN</button>
+          <button type="button" id="btn-de" aria-pressed="false">DE</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="beta-hero">
+      <div class="eyebrow" data-i18n="eyebrow">Android Closed Beta &middot; 2-Click Onboarding</div>
+      <div class="hero-title-row">
+        <img class="hero-icon" src="./assets/icon.png" alt="Bombastic Royal App Icon" width="68" height="68" />
+        <h1 data-i18n="heroTitle">Join the Bombastic Royal Beta</h1>
+      </div>
+      <p class="lead" data-i18n="heroLead">
+        Help test Bombastic Royal (Unreal Engine 5.8 3D 4-player bomb arena) on Android. Follow the 3 steps below with the exact same Google account &mdash; no manual email approval required.
+      </p>
+
+      <div class="callout" role="note">
+        <div class="callout-title" data-i18n="reqTitle">Important Requirement: Android 15+ (API 35+, Vulkan) Only</div>
+        <p data-i18n="reqBody">
+          Bombastic Royal uses a modern Unreal Engine 5.8 Vulkan-only renderer and requires Android 15 or newer. Devices on Android 14 or older will show "Your device isn't compatible with this version" on Google Play and cannot join the test.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="card step-card">
+          <div>
+            <div class="step-badge">1</div>
+            <h2 data-i18n="s1Title">Join the Public Google Group</h2>
+            <p data-i18n="s1Desc">
+              Open the tester group and click "Join group". Membership is open to everyone on the web and grants instant access to the Play Store test track.
+            </p>
+          </div>
+          <div>
+            <a class="btn primary" href="https://groups.google.com/g/bombastic-royal-testers" target="_blank" rel="noopener noreferrer" data-i18n="s1Btn">
+              1. Open Google Group &rarr;
+            </a>
+            <div class="step-note" data-i18n="s1Note">Group: bombastic-royal-testers@googlegroups.com</div>
+          </div>
+        </article>
+
+        <article class="card step-card">
+          <div>
+            <div class="step-badge">2</div>
+            <h2 data-i18n="s2Title">Accept Tester Invite (Web Opt-In)</h2>
+            <p data-i18n="s2Desc">
+              Open the Google Play tester opt-in page and click "Become a tester". Make sure you are signed in with the exact same Google account you used in Step 1.
+            </p>
+          </div>
+          <div>
+            <a class="btn primary" href="https://play.google.com/apps/testing/com.bombasticroyal.arena" target="_blank" rel="noopener noreferrer" data-i18n="s2Btn">
+              2. Become a Tester &rarr;
+            </a>
+            <div class="step-note" data-i18n="s2Note">Same Google account as Google Play &amp; Step 1</div>
+          </div>
+        </article>
+
+        <article class="card step-card">
+          <div>
+            <div class="step-badge">3</div>
+            <h2 data-i18n="s3Title">Install &amp; Keep for 14 Days</h2>
+            <p data-i18n="s3Desc">
+              Install Bombastic Royal from Google Play, launch a quick match or lobby every few days, and keep it installed for at least 14 days so Google counts your test.
+            </p>
+          </div>
+          <div>
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.bombasticroyal.arena" target="_blank" rel="noopener noreferrer" data-i18n="s3Btn">
+              3. Install on Google Play &rarr;
+            </a>
+            <div class="step-note">
+              <span data-i18n="s3Note">Feedback / bugs:</span>
+              <a href="mailto:bori.alpaslan.apps@gmail.com">bori.alpaslan.apps@gmail.com</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <article class="card ios-card">
+        <div class="ios-card-copy">
+          <h3 data-i18n="iosTitle">Testing on iPhone / iPad (iOS)?</h3>
+          <p data-i18n="iosDesc">
+            iOS Closed Beta testing runs directly via Apple TestFlight &mdash; no Google Group needed.
+          </p>
+        </div>
+        <a class="btn" href="https://testflight.apple.com/join/rJ9WpREJ" target="_blank" rel="noopener noreferrer" data-i18n="iosBtn">
+          Open Apple TestFlight &rarr;
+        </a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 BA Studio Switzerland &middot; Boran Alpaslan &middot; Zuercherstrasse 1, 4332 Stein, Switzerland</span>
+      <span data-i18n="footerNote">Free static site &middot; No cookies or web tracking</span>
+    </div>
+  </footer>
+
+  <script>
+    const copy = {
+      en: {
+        brandSub: "Independent Game Studio \u00b7 Boran Alpaslan",
+        navHome: "Home",
+        navBeta: "Closed Beta",
+        navSupport: "Support",
+        navPrivacy: "Privacy",
+        eyebrow: "Android Closed Beta \u00b7 2-Click Onboarding",
+        heroTitle: "Join the Bombastic Royal Beta",
+        heroLead: "Help test Bombastic Royal (Unreal Engine 5.8 3D 4-player bomb arena) on Android. Follow the 3 steps below with the exact same Google account \u2014 no manual email approval required.",
+        reqTitle: "Important Requirement: Android 15+ (API 35+, Vulkan) Only",
+        reqBody: "Bombastic Royal uses a modern Unreal Engine 5.8 Vulkan-only renderer and requires Android 15 or newer. Devices on Android 14 or older will show \"Your device isn't compatible with this version\" on Google Play and cannot join the test.",
+        s1Title: "Join the Public Google Group",
+        s1Desc: "Open the tester group and click \"Join group\". Membership is open to everyone on the web and grants instant access to the Play Store test track.",
+        s1Btn: "1. Open Google Group \u2192",
+        s1Note: "Group: bombastic-royal-testers@googlegroups.com",
+        s2Title: "Accept Tester Invite (Web Opt-In)",
+        s2Desc: "Open the Google Play tester opt-in page and click \"Become a tester\". Make sure you are signed in with the exact same Google account you used in Step 1.",
+        s2Btn: "2. Become a Tester \u2192",
+        s2Note: "Same Google account as Google Play & Step 1",
+        s3Title: "Install & Keep for 14 Days",
+        s3Desc: "Install Bombastic Royal from Google Play, launch a quick match or lobby every few days, and keep it installed for at least 14 days so Google counts your test.",
+        s3Btn: "3. Install on Google Play \u2192",
+        s3Note: "Feedback / bugs:",
+        iosTitle: "Testing on iPhone / iPad (iOS)?",
+        iosDesc: "iOS Closed Beta testing runs directly via Apple TestFlight \u2014 no Google Group needed.",
+        iosBtn: "Open Apple TestFlight \u2192",
+        footerNote: "Free static site \u00b7 No cookies or web tracking"
+      },
+      de: {
+        brandSub: "Unabh\u00e4ngiges Game-Studio \u00b7 Boran Alpaslan",
+        navHome: "Startseite",
+        navBeta: "Closed Beta",
+        navSupport: "Support",
+        navPrivacy: "Datenschutz",
+        eyebrow: "Android Closed Beta \u00b7 Sofort-Beitritt",
+        heroTitle: "Bombastic Royal Beta beitreten",
+        heroLead: "Teste Bombastic Royal (Unreal Engine 5.8 3D-4-Spieler-Bomben-Arena) auf Android. Folge einfach den 3 Schritten mit demselben Google-Konto \u2014 ohne manuelle Freischaltung.",
+        reqTitle: "Wichtige Voraussetzung: Nur Android 15+ (API 35+, Vulkan)",
+        reqBody: "Bombastic Royal nutzt einen modernen Vulkan-Only-Renderer (UE 5.8) und setzt Android 15 oder neuer voraus. Auf Ger\u00e4ten mit Android 14 oder \u00e4lter meldet Google Play \"Dieses Ger\u00e4t ist nicht mit dieser Version kompatibel\".",
+        s1Title: "Offener Google-Gruppe beitreten",
+        s1Desc: "\u00d6ffne die Tester-Gruppe und klicke auf \"Gruppe beitreten\". Jeder im Web kann sofort beitreten und schaltet damit den Play-Store-Testtrack frei.",
+        s1Btn: "1. Google-Gruppe \u00f6ffnen \u2192",
+        s1Note: "Gruppe: bombastic-royal-testers@googlegroups.com",
+        s2Title: "Tester-Einladung im Web annehmen",
+        s2Desc: "\u00d6ffne die Google-Play-Testseite und klicke auf \"Tester werden\". Wichtig: Verwende exakt dasselbe Google-Konto wie in Schritt 1.",
+        s2Btn: "2. Tester werden \u2192",
+        s2Note: "Gleiches Google-Konto wie Google Play & Schritt 1",
+        s3Title: "Installieren & 14 Tage behalten",
+        s3Desc: "Installiere Bombastic Royal \u00fcber Google Play, starte das Spiel alle paar Tage kurz und lass es mindestens 14 Tage installiert, damit Google deinen Test z\u00e4hlt.",
+        s3Btn: "3. Bei Google Play installieren \u2192",
+        s3Note: "Feedback / Bugs:",
+        iosTitle: "Du testest auf iPhone / iPad (iOS)?",
+        iosDesc: "Der iOS-Beta-Test l\u00e4uft direkt \u00fcber Apple TestFlight \u2014 ohne Google-Gruppe.",
+        iosBtn: "Apple TestFlight \u00f6ffnen \u2192",
+        footerNote: "Kostenlose statische Seite \u00b7 Keine Cookies oder Web-Tracking"
+      }
+    };
+
+    let currentLang = (navigator.language || "en").toLowerCase().startsWith("de") ? "de" : "en";
+    const btnEn = document.getElementById("btn-en");
+    const btnDe = document.getElementById("btn-de");
+
+    function setLang(lang) {
+      currentLang = lang === "de" ? "de" : "en";
+      document.documentElement.lang = currentLang;
+      btnEn.setAttribute("aria-pressed", String(currentLang === "en"));
+      btnDe.setAttribute("aria-pressed", String(currentLang === "de"));
+      const dict = copy[currentLang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    btnEn.addEventListener("click", () => setLang("en"));
+    btnDe.addEventListener("click", () => setLang("de"));
+    setLang(currentLang);
+  </script>
+</body>
+</html>
