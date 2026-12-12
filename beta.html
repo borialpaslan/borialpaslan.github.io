@@ -108,6 +108,7 @@
         <div class="lang-switch" role="group" aria-label="Language switch">
           <button type="button" id="btn-en" aria-pressed="true">EN</button>
           <button type="button" id="btn-de" aria-pressed="false">DE</button>
+          <button type="button" id="btn-tr" aria-pressed="false">TR</button>
         </div>
       </div>
     </div>
@@ -208,6 +209,7 @@
   <script>
     const copy = {
       en: {
+        pageTitle: "Bombastic Royal \u2014 Closed Beta Onboarding (Android 14+ & iOS)",
         brandSub: "Independent Game Studio \u00b7 Boran Alpaslan",
         navHome: "Home",
         navBeta: "Closed Beta",
@@ -236,6 +238,7 @@
         footerNote: "Free static site \u00b7 No cookies or web tracking"
       },
       de: {
+        pageTitle: "Bombastic Royal \u2014 Closed Beta Teilnahme (Android 14+ & iOS)",
         brandSub: "Unabh\u00e4ngiges Game-Studio \u00b7 Boran Alpaslan",
         navHome: "Startseite",
         navBeta: "Closed Beta",
@@ -262,27 +265,80 @@
         iosDesc: "Der iOS-Beta-Test l\u00e4uft direkt \u00fcber Apple TestFlight \u2014 ohne Google-Gruppe.",
         iosBtn: "Apple TestFlight \u00f6ffnen \u2192",
         footerNote: "Kostenlose statische Seite \u00b7 Keine Cookies oder Web-Tracking"
+      },
+      tr: {
+        pageTitle: "Bombastic Royal \u2014 Kapal\u0131 Beta Kat\u0131l\u0131m\u0131 (Android 14+ & iOS)",
+        brandSub: "Ba\u011f\u0131ms\u0131z Oyun St\u00fcdyosu \u00b7 Boran Alpaslan",
+        navHome: "Ana Sayfa",
+        navBeta: "Kapal\u0131 Beta",
+        navSupport: "Destek",
+        navPrivacy: "Gizlilik",
+        eyebrow: "Android Kapal\u0131 Beta \u00b7 H\u0131zl\u0131 Kat\u0131l\u0131m",
+        heroTitle: "Bombastic Royal Beta'ya Kat\u0131l",
+        heroLead: "Bombastic Royal'i (Unreal Engine 5.8 3D 4 oyunculu bomba arenas\u0131) Android'de test et. A\u015fa\u011f\u0131daki 3 ad\u0131m\u0131 ayn\u0131 Google hesab\u0131yla takip et \u2014 manuel onay gerekmez.",
+        reqTitle: "\u00d6nemli Gereksinim: Yaln\u0131zca Android 14+ (API 34+, Vulkan)",
+        reqBody: "Bombastic Royal, modern Unreal Engine 5.8 Vulkan-only grafik motorunu kullan\u0131r ve Android 14 veya \u00fczerini gerektirir. Android 13 ve alt\u0131 cihazlarda Google Play \"Cihaz\u0131n\u0131z bu s\u00fcr\u00fcmle uyumlu de\u011fil\" uyar\u0131s\u0131 g\u00f6sterir ve teste kat\u0131l\u0131namaz.",
+        s1Title: "A\u00e7\u0131k Google Grubuna Kat\u0131l",
+        s1Desc: "Test grubunu a\u00e7 ve \"Gruba kat\u0131l\" butonuna t\u0131kla. Web'deki herkes an\u0131nda kat\u0131labilir ve bu i\u015flem Google Play test s\u00fcr\u00fcm\u00fcne eri\u015fimi hemen a\u00e7ar.",
+        s1Btn: "1. Google Grubunu A\u00e7 \u2192",
+        s1Note: "Grup: bombastic-royal-testers@googlegroups.com",
+        s2Title: "Test Davetini Kabul Et (Web Kat\u0131l\u0131m\u0131)",
+        s2Desc: "Google Play test sayfas\u0131n\u0131 a\u00e7 ve \"Test kullan\u0131c\u0131s\u0131 ol\" butonuna t\u0131kla. \u00d6nemli: 1. ad\u0131mda kulland\u0131\u011f\u0131n Google hesab\u0131yla tam olarak ayn\u0131 hesapta oturum a\u00e7m\u0131\u015f ol.",
+        s2Btn: "2. Test Kullan\u0131c\u0131s\u0131 Ol \u2192",
+        s2Note: "Google Play ve 1. ad\u0131mla ayn\u0131 Google hesab\u0131",
+        s3Title: "Y\u00fckle ve 14 G\u00fcn Boyunca Silme",
+        s3Desc: "Bombastic Royal'i Google Play'den y\u00fckle, birka\u00e7 g\u00fcnde bir k\u0131sa s\u00fcreli\u011fine a\u00e7 ve Google'\u0131n testini saymas\u0131 i\u00e7in en az 14 g\u00fcn cihaz\u0131nda y\u00fckl\u00fc b\u0131rak.",
+        s3Btn: "3. Google Play'den Y\u00fckle \u2192",
+        s3Note: "Geri bildirim / hata bildirimi:",
+        iosTitle: "iPhone / iPad (iOS) \u00fczerinden mi test ediyorsun?",
+        iosDesc: "iOS Kapal\u0131 Beta testi do\u011frudan Apple TestFlight \u00fczerinden yap\u0131l\u0131r \u2014 Google Grubu gerekmez.",
+        iosBtn: "Apple TestFlight'\u0131 A\u00e7 \u2192",
+        footerNote: "\u00dccretsiz statik sayfa \u00b7 \u00c7erez veya web takibi yok"
       }
     };
 
-    let currentLang = (navigator.language || "en").toLowerCase().startsWith("de") ? "de" : "en";
-    const btnEn = document.getElementById("btn-en");
-    const btnDe = document.getElementById("btn-de");
+    function detectLang() {
+      const param = new URLSearchParams(window.location.search).get("lang");
+      if (param) {
+        const p = param.toLowerCase();
+        if (copy[p]) return p;
+      }
+      const langs = Array.isArray(navigator.languages) && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || "en"];
+      for (const raw of langs) {
+        const code = String(raw || "").toLowerCase();
+        if (code.startsWith("tr")) return "tr";
+        if (code.startsWith("de")) return "de";
+        if (code.startsWith("en")) return "en";
+      }
+      return "en";
+    }
+
+    let currentLang = detectLang();
+    const langButtons = {
+      en: document.getElementById("btn-en"),
+      de: document.getElementById("btn-de"),
+      tr: document.getElementById("btn-tr")
+    };
 
     function setLang(lang) {
-      currentLang = lang === "de" ? "de" : "en";
+      currentLang = copy[lang] ? lang : "en";
       document.documentElement.lang = currentLang;
-      btnEn.setAttribute("aria-pressed", String(currentLang === "en"));
-      btnDe.setAttribute("aria-pressed", String(currentLang === "de"));
+      Object.entries(langButtons).forEach(([code, btn]) => {
+        if (btn) btn.setAttribute("aria-pressed", String(code === currentLang));
+      });
       const dict = copy[currentLang];
+      if (dict.pageTitle) document.title = dict.pageTitle;
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
         if (dict[key]) el.textContent = dict[key];
       });
     }
 
-    btnEn.addEventListener("click", () => setLang("en"));
-    btnDe.addEventListener("click", () => setLang("de"));
+    Object.entries(langButtons).forEach(([code, btn]) => {
+      if (btn) btn.addEventListener("click", () => setLang(code));
+    });
     setLang(currentLang);
   </script>
 </body>
