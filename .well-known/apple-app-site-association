@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "6GH2PY8V7Q.com.bombasticroyal.arena"
+        ],
+        "components": [
+          {
+            "/": "/join*",
+            "comment": "Matches /join.html?code=XXXXXX and /join/XXXXXX"
+          }
+        ]
+      }
+    ]
+  }
+}

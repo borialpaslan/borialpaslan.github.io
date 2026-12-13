@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bombasticroyal.arena",
+      "sha256_cert_fingerprints": [
+        "F1:58:1A:8D:4A:E7:13:D9:37:A2:B1:5E:38:EA:2D:52:61:9A:22:72:B7:EE:AB:13:9B:7E:D8:34:5F:F1:50:95",
+        "D1:35:1E:F2:6A:7E:3B:97:A9:11:E2:ED:95:17:93:52:EF:80:46:DA:D9:AD:3C:C0:21:9E:E1:B6:71:41:A1:E8",
+        "12:91:34:BE:BA:F1:F8:9F:B8:7F:05:86:04:DF:AA:1A:46:92:B0:03:51:9E:69:EB:70:30:09:BB:AD:E7:FA:8A",
+        "9D:1E:DA:B1:E0:65:8B:79:93:A3:9F:B2:C7:55:DE:93:14:57:E4:A1:35:9B:A1:A9:72:26:9C:B7:C7:C0:EC:3E"
+      ]
+    }
+  }
+]
